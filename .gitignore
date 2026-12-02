@@ -57,3 +57,10 @@ buck-out/
 
 # CocoaPods
 /ios/Pods/
+
+# Desktop app
+desktop/dist/
+desktop/release/
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+.cursor/

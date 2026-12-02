@@ -2,12 +2,14 @@
   "name": "yeelight",
   "version": "0.0.1",
   "private": true,
+  "description": "Deprecated React Native Yeelight app. Hearth, the desktop app in desktop/, replaces it.",
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "start": "react-native start",
     "test": "jest",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "release": "npm --prefix desktop run release"
   },
   "dependencies": {
     "@react-native-community/masked-view": "^0.1.10",
