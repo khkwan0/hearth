@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@babel/core": "7.10.5",
-    "@babel/runtime": "7.10.5",
+    "@babel/runtime": "7.29.16",
     "@react-native-community/eslint-config": "1.1.0",
     "babel-jest": "25.5.1",
     "eslint": "6.8.0",
